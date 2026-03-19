@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Камень Ножницы Бумага</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>✊ ✂ 📄</h1>
+
+  <h2>Выбери ход</h2>
+  <div class="choices">
+    <button class="choice" onclick="setPlayer('rock')">✊</button>
+    <button class="choice" onclick="setPlayer('scissors')">✂</button>
+    <button class="choice" onclick="setPlayer('paper')">📄</button>
+  </div>
+
+  <h3>Режим бота</h3>
+  <div class="bot-modes">
+    <button onclick="setBotMode('random')">🎲</button>
+    <button onclick="setBotMode('rock')">✊</button>
+    <button onclick="setBotMode('scissors')">✂</button>
+    <button onclick="setBotMode('paper')">📄</button>
+  </div>
+
+  <button class="play" onclick="playGame()">Играть</button>
+
+  <div id="battle" class="battle">
+    <span id="playerIcon">❔</span>
+    <span>VS</span>
+    <span id="botIcon">❔</span>
+  </div>
+
+  <p id="result"></p>
+
+  <div class="score">
+    Ты: <span id="pScore">0</span> |
+    Бот: <span id="bScore">0</span> |
+    Ничьи: <span id="dScore">0</span>
+  </div>
+</div>
+
+<audio id="winSound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+<audio id="loseSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+<audio id="drawSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
